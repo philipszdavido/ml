@@ -1,0 +1,55 @@
+| Student | (x_1) (study) | (x_2) (sleep) | (y) |
+| ------- | ------------- | ------------- | --- |
+| A       | 2             | 8             | 0   |
+| B       | 3             | 7             | 0   |
+| C       | 5             | 6             | 1   |
+| D       | 6             | 5             | 1   |
+
+
+| Keyword in question    | Use                 |
+| ---------------------- | ------------------- |
+| “sigmoid”, “log-odds”  | Logistic regression |
+| “prior”, “likelihood”  | Naive Bayes         |
+| “distance”, “nearest”  | k-NN                |
+| “margin”, “hyperplane” | SVM                 |
+| “entropy”, “Gini”      | Decision tree       |
+
+
+| Sample | Legs (x₁) | Length (x₂) | Label       |
+| ------ | --------- | ----------- | ----------- |
+| 1      | 6         | 5           | Ladybug     |
+| 2      | 6         | 6           | Ladybug     |
+| 3      | 6         | 4           | Ladybug     |
+| 4      | 8         | 20          | Caterpillar |
+| 5      | 10        | 25          | Caterpillar |
+| 6      | 12        | 30          | Caterpillar |
+
+
+| Sample | Legs (x₁) | Length (x₂) | Label       |
+| ------ | --------- | ----------- | ----------- |
+| 1      | 6         | 5           | Ladybug     | 6-5 = 1
+| 2      | 6         | 6           | Ladybug     | 6-6 = 0
+| 3      | 6         | 4           | Ladybug     |6-4=2
+| 4      | 8         | 20          | Caterpillar | 8-20 = -
+| 5      | 10        | 25          | Caterpillar |10-25=-
+| 6      | 12        | 30          | Caterpillar |12-30=-
+
+
+| Sample | Legs (x₁) | Length (x₂) | Label       |
+| ------ | --------- | ----------- | ----------- |
+| 1      | 6         | 5           | Ladybug     | 6-5 = 1
+| 2      | 6         | 6           | Ladybug     | 6-6 = 0
+| 3      | 6         | 4           | Ladybug     |6-4=2
+| 4      | 8         | 20          | Caterpillar | 8-20 = -
+| 5      | 10        | 25          | Caterpillar |10-25=-
+| 6      | 12        | 30          | Caterpillar |12-30=-
+
+leg label
+6 0
+6 0
+6 0
+8 1
+10 1
+12 1
+
+

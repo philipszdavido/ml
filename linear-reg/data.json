@@ -1,0 +1,28 @@
+{
+  "birds": [
+    {
+      "height": 90,
+      "type": "Big"
+    },
+    {
+      "height": 50,
+      "type": "Small"
+    },
+    {
+      "height": 50,
+      "type": "Small"
+    },
+    {
+      "height": 50,
+      "type": "Small"
+    },
+    {
+      "height": 50,
+      "type": "Small"
+    },
+    {
+      "height": 50,
+      "type": "Small"
+    }
+  ]
+}
